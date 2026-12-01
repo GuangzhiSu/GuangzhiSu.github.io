@@ -40,6 +40,11 @@
             {% if c.instructor_url %}<a href="{{ c.instructor_url }}" target="_blank" rel="noopener">{{ c.instructor }}</a>{% else %}{{ c.instructor }}{% endif %}
             · {% if c.estimated %}~{% endif %}{{ c.students }} students{% if c.estimated %} (est.){% endif %}
           </div>
+          {% if c.syllabus %}
+            <a class="teaching-syllabus" href="{{ c.syllabus | relative_url }}" target="_blank" rel="noopener"
+              ><i class="fa-regular fa-file-pdf"></i> Syllabus</a
+            >
+          {% endif %}
         </div>
       </div>
     {% endfor %}

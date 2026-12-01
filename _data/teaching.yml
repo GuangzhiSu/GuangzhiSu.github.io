@@ -16,6 +16,7 @@ courses:
 
   - term: Fall 2026
     code: COMPSCI 308
+    syllabus: assets/pdf/syllabi/COMPSCI308_Fall2026.pdf
     title: Design and Analysis of Algorithms
     instructor: Prof. Mustafa Misir
     instructor_url: https://mustafamisir.github.io/
@@ -23,6 +24,7 @@ courses:
 
   - term: Fall 2026
     code: MATH 101A
+    syllabus: assets/pdf/syllabi/MATH101A_Fall2026.pdf
     title: "Introductory Calculus: Differentiation"
     instructor: Prof. Lin Jiu
     instructor_url: https://jiulin90.github.io/
@@ -30,6 +32,7 @@ courses:
 
   - term: Fall 2025
     code: STATS 302
+    syllabus: assets/pdf/syllabi/STATS302_Fall2025.pdf
     title: Principles of Machine Learning
     instructor: Prof. Mustafa Misir
     instructor_url: https://mustafamisir.github.io/
@@ -44,6 +47,7 @@ courses:
 
   - term: Fall 2024
     code: COMPSCI 203
+    syllabus: assets/pdf/syllabi/COMPSCI203_Fall2024.pdf
     title: Discrete Math for Computer Science
     instructor: Prof. Xingshi Cai
     instructor_url: https://newptcai.gitlab.io/

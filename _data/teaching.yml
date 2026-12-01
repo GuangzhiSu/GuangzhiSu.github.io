@@ -1,0 +1,44 @@
+# Teaching shown on the homepage. Newest first.
+# students: class size; set `estimated: true` for a term that hasn't started.
+role: Teaching Assistant
+institution: Duke Kunshan University
+certification: College Reading and Learning Association (CRLA) Level 1 tutor certification
+
+courses:
+  - term: Spring 2027
+    code: MATH 202
+    title: Multivariable Calculus
+    instructor: Prof. Heejin Lee
+    students: 40
+    estimated: true
+    upcoming: true
+
+  - term: Fall 2026
+    code: COMPSCI 308
+    title: Design and Analysis of Algorithms
+    instructor: Prof. Mustafa Misir
+    students: 19
+
+  - term: Fall 2026
+    code: MATH 101A
+    title: "Introductory Calculus: Differentiation"
+    instructor: Prof. Lin Jiu
+    students: 25
+
+  - term: Fall 2025
+    code: STATS 302
+    title: Principles of Machine Learning
+    instructor: Prof. Mustafa Misir
+    students: 24
+
+  - term: Spring 2025
+    code: COMPSCI 101
+    title: Introduction to Computer Science
+    instructor: Prof. Zhenyu Yang
+    students: 57
+
+  - term: Fall 2024
+    code: COMPSCI 203
+    title: Discrete Math for Computer Science
+    instructor: Prof. Xingshi Cai
+    students: 21

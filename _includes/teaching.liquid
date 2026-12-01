@@ -1,0 +1,46 @@
+{% assign t = site.data.teaching %}
+{% assign total_students = 0 %}
+{% for c in t.courses %}
+  {% assign total_students = total_students | plus: c.students %}
+{% endfor %}
+{% assign rounded_students = total_students | divided_by: 10 | times: 10 %}
+
+<div class="teaching">
+  <div class="teaching-stats">
+    <div class="teaching-stat">
+      <strong>{{ t.courses.size }}</strong><span>courses as {{ t.role | downcase }}</span>
+    </div>
+    <div class="teaching-stat">
+      <strong>{{ rounded_students }}+</strong><span>students supported</span>
+    </div>
+    <div class="teaching-stat">
+      <strong>CRLA L1</strong><span>certified tutor</span>
+    </div>
+  </div>
+
+  <p class="teaching-intro">
+    {{ t.role }} at {{ t.institution }} across math, algorithms, and machine learning.
+    {% if t.certification %}Holds the {{ t.certification }}.{% endif %}
+  </p>
+
+  <div class="teaching-list">
+    {% for c in t.courses %}
+      <div class="teaching-course{% if c.upcoming %} is-upcoming{% endif %}">
+        <div class="teaching-term">
+          {{ c.term }}
+          {% if c.upcoming %}<span class="teaching-upcoming">upcoming</span>{% endif %}
+        </div>
+        <div class="teaching-body">
+          <div class="teaching-title">
+            <span class="teaching-code">{{ c.code }}</span>
+            {{ c.title }}
+          </div>
+          <div class="teaching-meta">
+            with {{ c.instructor }}
+            · {% if c.estimated %}~{% endif %}{{ c.students }} students{% if c.estimated %} (est.){% endif %}
+          </div>
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+</div>

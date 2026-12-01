@@ -13,6 +13,7 @@ profile:
 
 social: true # includes social icons at the bottom of the page
 experiences: true # displays the selected experiences timeline
+teaching: true # shows _data/teaching.yml below the experiences
 featured_projects: true # shows projects marked `featured: true` below the bio
 ---
 

@@ -1808,3 +1808,108 @@ figure.cover {
     color: var(--global-theme-color);
   }
 }
+
+// Teaching
+
+.teaching {
+  margin-bottom: 2rem;
+
+  .teaching-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.75rem;
+    margin: 0.5rem 0 1rem;
+  }
+
+  .teaching-stat {
+    display: flex;
+    flex-direction: column;
+    padding: 0.8rem 1rem;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 0.75rem;
+
+    strong {
+      font-size: 1.7rem;
+      line-height: 1.15;
+      color: var(--global-theme-color);
+    }
+
+    span {
+      font-size: 0.85rem;
+      color: var(--global-text-color-light);
+    }
+  }
+
+  .teaching-intro {
+    color: var(--global-text-color-light);
+    margin-bottom: 0.75rem;
+  }
+
+  .teaching-list {
+    border: 1px solid var(--global-divider-color);
+    border-radius: 0.75rem;
+    overflow: hidden;
+  }
+
+  .teaching-course {
+    display: grid;
+    grid-template-columns: 9rem 1fr;
+    gap: 1rem;
+    padding: 0.8rem 1rem;
+    border-top: 1px solid var(--global-divider-color);
+    transition: background 0.2s ease;
+
+    &:first-child {
+      border-top: none;
+    }
+
+    &:hover {
+      background: var(--global-code-bg-color);
+    }
+
+    @media (max-width: 576px) {
+      grid-template-columns: 1fr;
+      gap: 0.2rem;
+    }
+  }
+
+  .teaching-term {
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--global-text-color-light);
+  }
+
+  .teaching-upcoming {
+    display: inline-block;
+    margin-left: 0.3rem;
+    padding: 0 0.45rem;
+    border-radius: 999px;
+    background: var(--global-theme-color);
+    color: var(--global-hover-text-color, #fff);
+    font-size: 0.68rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    vertical-align: middle;
+  }
+
+  .teaching-title {
+    font-weight: 600;
+  }
+
+  .teaching-code {
+    display: inline-block;
+    margin-right: 0.4rem;
+    padding: 0 0.45rem;
+    border-radius: 0.35rem;
+    border: 1px solid var(--global-theme-color);
+    color: var(--global-theme-color);
+    font-size: 0.78rem;
+    font-weight: 600;
+    vertical-align: 1px;
+  }
+
+  .teaching-meta {
+    font-size: 0.88rem;
+    color: var(--global-text-color-light);
+  }
+}

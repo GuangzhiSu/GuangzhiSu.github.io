@@ -9,6 +9,7 @@ courses:
     code: MATH 202
     title: Multivariable Calculus
     instructor: Prof. Heejin Lee
+    instructor_url: https://sites.google.com/view/heejinlee
     students: 40
     estimated: true
     upcoming: true
@@ -17,28 +18,33 @@ courses:
     code: COMPSCI 308
     title: Design and Analysis of Algorithms
     instructor: Prof. Mustafa Misir
+    instructor_url: https://mustafamisir.github.io/
     students: 19
 
   - term: Fall 2026
     code: MATH 101A
     title: "Introductory Calculus: Differentiation"
     instructor: Prof. Lin Jiu
+    instructor_url: https://jiulin90.github.io/
     students: 25
 
   - term: Fall 2025
     code: STATS 302
     title: Principles of Machine Learning
     instructor: Prof. Mustafa Misir
+    instructor_url: https://mustafamisir.github.io/
     students: 24
 
   - term: Spring 2025
     code: COMPSCI 101
     title: Introduction to Computer Science
     instructor: Prof. Zhenyu Yang
+    instructor_url: https://scholars.duke.edu/person/zhenyu.yang893/teaching-mentoring
     students: 57
 
   - term: Fall 2024
     code: COMPSCI 203
     title: Discrete Math for Computer Science
     instructor: Prof. Xingshi Cai
+    instructor_url: https://newptcai.gitlab.io/
     students: 21

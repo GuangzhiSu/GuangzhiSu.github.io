@@ -36,7 +36,8 @@
             {{ c.title }}
           </div>
           <div class="teaching-meta">
-            with {{ c.instructor }}
+            with
+            {% if c.instructor_url %}<a href="{{ c.instructor_url }}" target="_blank" rel="noopener">{{ c.instructor }}</a>{% else %}{{ c.instructor }}{% endif %}
             · {% if c.estimated %}~{% endif %}{{ c.students }} students{% if c.estimated %} (est.){% endif %}
           </div>
         </div>

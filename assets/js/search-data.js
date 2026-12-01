@@ -30,12 +30,12 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "nav-repositories",
-          title: "repositories",
-          description: "A curated list of project repositories from this site, with short descriptions and links to GitHub.",
+        },{id: "nav-teaching",
+          title: "teaching",
+          description: "Courses I&#39;ve supported as a teaching assistant.",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/repositories/";
+            window.location.href = "/teaching/";
           },
         },{id: "nav-fun",
           title: "fun",

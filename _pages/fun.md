@@ -37,7 +37,7 @@ chart:
 <h2 class="fun-section-title">places I've been</h2>
 
 <div class="travel-stats">
-  <a href="#china" class="travel-stat"><strong>14</strong><span>provinces & regions in China</span></a>
+  <a href="#china" class="travel-stat"><strong>17</strong><span>provinces & regions in China</span></a>
   <a href="#world" class="travel-stat"><strong>6</strong><span>countries</span></a>
   <a href="#usa" class="travel-stat"><strong>10</strong><span>U.S. states</span></a>
 </div>
@@ -62,9 +62,12 @@ chart:
   <span class="travel-chip">Fujian</span>
   <span class="travel-chip">Guangxi</span>
   <span class="travel-chip">Guizhou</span>
+  <span class="travel-chip">Hainan</span>
   <span class="travel-chip">Hong Kong</span>
   <span class="travel-chip">Hubei</span>
+  <span class="travel-chip">Hunan</span>
   <span class="travel-chip">Jiangsu</span>
+  <span class="travel-chip">Shaanxi</span>
   <span class="travel-chip">Shandong</span>
   <span class="travel-chip">Shanghai</span>
   <span class="travel-chip">Tianjin</span>

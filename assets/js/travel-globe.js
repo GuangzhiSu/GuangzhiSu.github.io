@@ -11,6 +11,7 @@
   const VISITED = [
     "CN-江苏省", "CN-上海市", "CN-北京市", "CN-天津市", "CN-福建省", "CN-新疆维吾尔自治区", "CN-贵州省",
     "CN-山东省", "CN-香港特别行政区", "CN-安徽省", "CN-浙江省", "CN-广西壮族自治区", "CN-湖北省", "CN-云南省",
+    "CN-陕西省", "CN-湖南省", "CN-海南省",
     "US-California", "US-Pennsylvania", "US-New York", "US-Massachusetts", "US-New Jersey", "US-Florida",
     "US-Georgia", "US-North Carolina", "US-Missouri", "US-Kentucky",
     "Singapore", "Turkey", "South Korea", "Japan",

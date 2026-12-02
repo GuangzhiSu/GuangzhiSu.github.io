@@ -30,14 +30,14 @@ chart:
   <div class="fun-fact">
     <span class="fun-emoji">✈️</span>
     <strong>Traveler</strong>
-    <span>Born in Nantong, college in Suzhou, now in Pittsburgh. The maps below show where else I've been.</span>
+    <span>Born in Nantong, college in Suzhou, now in Pittsburgh. The globe below shows where else I've been.</span>
   </div>
 </div>
 
 <h2 class="fun-section-title">places I've been</h2>
 
 <div class="travel-stats">
-  <a href="#china" class="travel-stat"><strong>13</strong><span>provinces & regions in China</span></a>
+  <a href="#china" class="travel-stat"><strong>14</strong><span>provinces & regions in China</span></a>
   <a href="#world" class="travel-stat"><strong>6</strong><span>countries</span></a>
   <a href="#usa" class="travel-stat"><strong>10</strong><span>U.S. states</span></a>
 </div>
@@ -51,50 +51,50 @@ chart:
   <div id="travel-globe" class="travel-globe"></div>
   <p class="travel-legend">
     <span class="legend-swatch legend-visited"></span> visited
-    <span class="legend-swatch legend-pin"></span> places that matter to me
-    <span class="text-muted">· drag to spin, scroll or pinch to zoom, hover a dot for its name</span>
+    <span class="text-muted">· hover to see names, drag to spin, scroll or pinch to zoom</span>
   </p>
 </div>
 
-<h3 id="china" class="travel-title">🇨🇳 China</h3>
+<h3 id="china" class="travel-title">🇨🇳 China · provinces & regions</h3>
 <div class="travel-chips">
-  <span class="travel-chip travel-chip-home">Jiangsu · born in Nantong, college in Suzhou</span>
-  <span class="travel-chip">Shanghai</span>
-  <span class="travel-chip">Beijing</span>
-  <span class="travel-chip">Zhejiang</span>
   <span class="travel-chip">Anhui</span>
+  <span class="travel-chip">Beijing</span>
   <span class="travel-chip">Fujian</span>
-  <span class="travel-chip">Shandong</span>
-  <span class="travel-chip">Hubei</span>
-  <span class="travel-chip">Guizhou</span>
-  <span class="travel-chip">Yunnan</span>
   <span class="travel-chip">Guangxi</span>
-  <span class="travel-chip">Xinjiang</span>
+  <span class="travel-chip">Guizhou</span>
   <span class="travel-chip">Hong Kong</span>
+  <span class="travel-chip">Hubei</span>
+  <span class="travel-chip">Jiangsu</span>
+  <span class="travel-chip">Shandong</span>
+  <span class="travel-chip">Shanghai</span>
+  <span class="travel-chip">Tianjin</span>
+  <span class="travel-chip">Xinjiang</span>
+  <span class="travel-chip">Yunnan</span>
+  <span class="travel-chip">Zhejiang</span>
 </div>
 
 <h3 id="world" class="travel-title">🌏 Countries</h3>
 <div class="travel-chips">
-  <span class="travel-chip travel-chip-home">China</span>
-  <span class="travel-chip">United States</span>
+  <span class="travel-chip">China</span>
   <span class="travel-chip">Japan</span>
-  <span class="travel-chip">South Korea</span>
   <span class="travel-chip">Singapore</span>
+  <span class="travel-chip">South Korea</span>
   <span class="travel-chip">Türkiye</span>
+  <span class="travel-chip">United States</span>
 </div>
 
 <h3 id="usa" class="travel-title">🇺🇸 U.S. states</h3>
 <div class="travel-chips">
-  <span class="travel-chip travel-chip-home">Pennsylvania · Pittsburgh (CMU)</span>
-  <span class="travel-chip travel-chip-home">North Carolina · Durham (Duke)</span>
   <span class="travel-chip">California</span>
-  <span class="travel-chip">New York</span>
-  <span class="travel-chip">Massachusetts · Boston</span>
-  <span class="travel-chip">New Jersey</span>
-  <span class="travel-chip">Florida · Miami</span>
-  <span class="travel-chip">Georgia · Atlanta</span>
-  <span class="travel-chip">Missouri · St. Louis</span>
+  <span class="travel-chip">Florida</span>
+  <span class="travel-chip">Georgia</span>
   <span class="travel-chip">Kentucky</span>
+  <span class="travel-chip">Massachusetts</span>
+  <span class="travel-chip">Missouri</span>
+  <span class="travel-chip">New Jersey</span>
+  <span class="travel-chip">New York</span>
+  <span class="travel-chip">North Carolina</span>
+  <span class="travel-chip">Pennsylvania</span>
 </div>
 
 </div>

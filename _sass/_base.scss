@@ -1933,3 +1933,34 @@ figure.cover {
     text-decoration: none;
   }
 }
+
+.globe-wrap .globe-tooltip {
+  position: absolute;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  gap: 0.05rem;
+  min-width: 7rem;
+  padding: 0.4rem 0.7rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 0.5rem;
+  background: var(--global-bg-color);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+  color: var(--global-text-color);
+  font-size: 0.85rem;
+  line-height: 1.35;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.12s ease;
+
+  .globe-tooltip-sub {
+    font-size: 0.75rem;
+    color: var(--global-text-color-light);
+  }
+
+  .globe-tooltip-visited {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--global-theme-color);
+  }
+}

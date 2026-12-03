@@ -1964,3 +1964,117 @@ figure.cover {
     color: var(--global-theme-color);
   }
 }
+
+// Blog
+
+.blog-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-top: 0.5rem;
+}
+
+.blog-card {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 1.25rem;
+  padding: 1rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 0.9rem;
+  color: var(--global-text-color);
+  text-decoration: none;
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+
+  &:hover {
+    transform: translateY(-3px);
+    border-color: var(--global-theme-color);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.1);
+    text-decoration: none;
+    color: var(--global-text-color);
+  }
+
+  @media (max-width: 576px) {
+    grid-template-columns: 1fr;
+  }
+
+  .blog-card-img {
+    overflow: hidden;
+    border-radius: 0.6rem;
+    aspect-ratio: 4 / 3;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top;
+      transition: transform 0.4s ease;
+    }
+  }
+
+  &:hover .blog-card-img img {
+    transform: scale(1.04);
+  }
+
+  .blog-card-body {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .blog-card-meta {
+    font-size: 0.82rem;
+    color: var(--global-text-color-light);
+  }
+
+  .blog-card-title {
+    font-size: 1.35rem;
+    font-weight: 600;
+    margin: 0.3rem 0 0.5rem;
+    color: var(--global-text-color);
+  }
+
+  .blog-card-desc {
+    font-size: 0.95rem;
+    color: var(--global-text-color-light);
+    margin-bottom: 0.5rem;
+  }
+
+  .blog-card-more {
+    margin-top: auto;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--global-theme-color);
+  }
+}
+
+.post-content {
+  .blog-figure {
+    display: block;
+    margin: 0.5rem auto;
+    max-width: min(100%, 640px);
+  }
+
+  .blog-cover {
+    max-width: min(100%, 560px);
+  }
+
+  figure figcaption.caption {
+    text-align: center;
+  }
+
+  .blog-flow {
+    padding: 0.75rem 1rem;
+    border-left: 3px solid var(--global-theme-color);
+    border-radius: 0.4rem;
+    background: var(--global-code-bg-color);
+    font-weight: 600;
+  }
+
+  .blog-disclaimer {
+    font-size: 0.85rem;
+    font-style: italic;
+    color: var(--global-text-color-light);
+  }
+}

@@ -1,24 +1,43 @@
 ---
-layout: default
+layout: page
 permalink: /blog/
 title: blog
-# nav: true
-# nav_order: 5
+description: Technical write-ups on AI, spatial computing, and the products I find interesting.
+nav: true
+nav_order: 6
 ---
 
-<div class="post">
+{% comment %}
+  Lists posts marked `article: true`. Short life-update posts are not shown here.
+{% endcomment %}
+{% assign articles = site.posts | where: "article", true %}
 
-{% assign blog_name_size = site.blog_name | size %}
-{% assign blog_description_size = site.blog_description | size %}
-
-{% if blog_name_size > 0 or blog_description_size > 0 %}
-
-  <div class="header-bar">
-    <h1>{{ site.blog_name }}</h1>
-    <h2>{{ site.blog_description }}</h2>
-  </div>
+<div class="blog-list">
+  {% if articles.size > 0 %}
+    {% for post in articles %}
+      <a class="blog-card" href="{{ post.url | relative_url }}">
+        {% if post.thumbnail %}
+          <div class="blog-card-img">
+            <img src="{{ post.thumbnail | relative_url }}" alt="{{ post.title }}" loading="lazy">
+          </div>
+        {% endif %}
+        <div class="blog-card-body">
+          <div class="blog-card-meta">
+            {{ post.date | date: '%B %-d, %Y' }}
+            {% if post.read_time %}· {{ post.read_time }}{% endif %}
+          </div>
+          <h2 class="blog-card-title">{{ post.title }}</h2>
+          {% if post.description %}<p class="blog-card-desc">{{ post.description }}</p>{% endif %}
+          {% if post.tags.size > 0 %}
+            <div class="project-tags">
+              {% for tag in post.tags %}<span class="project-tag">{{ tag }}</span>{% endfor %}
+            </div>
+          {% endif %}
+          <span class="blog-card-more">Read article <i class="fa-solid fa-arrow-right"></i></span>
+        </div>
+      </a>
+    {% endfor %}
+  {% else %}
+    <p>No posts yet. Check back soon.</p>
   {% endif %}
-
-{% include timeline_posts.liquid %}
-
 </div>

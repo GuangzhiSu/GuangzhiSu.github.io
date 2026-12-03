@@ -4,7 +4,7 @@ title: fun
 permalink: /fun/
 description: The non-research side of me. Where I've been, and what I do when I'm not training models.
 nav: true
-nav_order: 6
+nav_order: 7
 chart:
   echarts: true
 ---

@@ -13,7 +13,35 @@ layout: default
   </style>
 {% endif %}
 
-<div class="post">
+<div class="post{% if page.article %} post-article{% endif %}">
+  {% if page.article %}
+    <div class="reading-progress" aria-hidden="true"><span></span></div>
+    <header class="article-header">
+      <a class="article-eyebrow" href="{{ '/blog/' | relative_url }}"><i class="fa-solid fa-arrow-left"></i> Blog</a>
+      <h1 class="article-title" data-toc-skip>{{ page.title }}</h1>
+      {% if page.description %}<p class="article-subtitle">{{ page.description }}</p>{% endif %}
+      <div class="article-byline">
+        <img class="article-avatar" src="{{ 'assets/img/prof_pic.jpg' | relative_url }}" alt="{{ site.first_name }} {{ site.last_name }}">
+        <div>
+          <div class="article-author">{{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}</div>
+          <div class="article-meta">
+            {{ page.date | date: '%B %-d, %Y' }}{% if page.read_time %} · {{ page.read_time }}{% endif %}
+          </div>
+        </div>
+      </div>
+      {% if page.tags.size > 0 %}
+        <div class="project-tags article-tags">
+          {% for tag in page.tags %}
+            <a class="project-tag" href="{{ tag | slugify | prepend: '/blog/tag/' | relative_url }}">{{ tag }}</a>
+          {% endfor %}
+        </div>
+      {% endif %}
+    </header>
+    <details class="article-toc-mobile">
+      <summary>Contents</summary>
+      {% toc %}
+    </details>
+  {% else %}
   <header class="post-header">
     <h1 class="post-title">{{ page.title }}</h1>
     <p class="post-meta">
@@ -57,6 +85,7 @@ layout: default
       {% endif %}
     </p>
   </header>
+  {% endif %}
 
   <article class="post-content">
     {% if page.toc and page.toc.beginning %}
@@ -69,6 +98,33 @@ layout: default
       {{ content }}
     </div>
   </article>
+
+  {% if page.article %}
+    <footer class="article-footer">
+      <img class="article-avatar" src="{{ 'assets/img/prof_pic.jpg' | relative_url }}" alt="{{ site.first_name }} {{ site.last_name }}">
+      <div>
+        <div class="article-author">Written by {{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}</div>
+        <div class="article-meta">I work on large language models, multimodal AI, and clinical AI, with a focus on safety, efficiency, and reliability.</div>
+        <a class="article-back" href="{{ '/blog/' | relative_url }}"><i class="fa-solid fa-arrow-left"></i> More posts</a>
+      </div>
+    </footer>
+    <script>
+      (function () {
+        var bar = document.querySelector(".reading-progress span");
+        if (!bar) return;
+        function update() {
+          var el = document.querySelector(".post-article");
+          var rect = el.getBoundingClientRect();
+          var total = el.offsetHeight - window.innerHeight;
+          var pct = total > 0 ? Math.min(100, Math.max(0, (-rect.top / total) * 100)) : 100;
+          bar.style.width = pct + "%";
+        }
+        window.addEventListener("scroll", update, { passive: true });
+        window.addEventListener("resize", update);
+        update();
+      })();
+    </script>
+  {% endif %}
 
   {% if page.citation %}
     {% include citation.liquid %}

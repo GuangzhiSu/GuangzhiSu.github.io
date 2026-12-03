@@ -37,6 +37,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/teaching/";
           },
+        },{id: "nav-blog",
+          title: "blog",
+          description: "Technical write-ups on AI, spatial computing, and the products I find interesting.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/blog/";
+          },
         },{id: "nav-fun",
           title: "fun",
           description: "The non-research side of me. Where I&#39;ve been, and what I do when I&#39;m not training models.",
@@ -44,7 +51,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/fun/";
           },
-        },{id: "post-a-post-with-plotly-js",
+        },{id: "post-the-ai-behind-pico-space-pro-a-technical-deep-dive",
+        
+          title: "The AI Behind PICO Space Pro: A Technical Deep Dive",
+        
+        description: "Exploring the intersection of computer vision, spatial computing, multimodal AI, and generative media.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/ai-behind-pico-space-pro/";
+          
+        },
+      },{id: "post-a-post-with-plotly-js",
         
           title: "a post with plotly.js",
         

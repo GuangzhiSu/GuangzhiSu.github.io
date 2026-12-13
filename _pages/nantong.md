@@ -112,9 +112,10 @@ nav: false
           <li><b>Bell Tower 钟楼</b>: a western-style tower built in the 1910s in front of the Yuan-dynasty watchtower. Its clock was made by J B Joyce &amp; Co in England.</li>
           <li><b>Tianning Temple 天宁寺</b>: first built in <b>863</b>, the oldest temple in the city.</li>
           <li><b>Nantong High School 南通中学</b>: founded by Zhang Jian in <b>1909</b> as the city's first modern secondary school, still one of Jiangsu's best-known high schools.</li>
+          <li><b>Nan Dajie 南大街</b>: the main shopping street, running south from the Bell Tower, still the busiest in the city.</li>
           <li><b>Sijie 寺街 and Xinanying 西南营</b>: lanes of old houses that people still live in.</li>
         </ul>
-        <p class="nt-note">On the satellite view you can see the moat curling around the old town. The Bell Tower pin is approximate.</p>
+        <p class="nt-note">On the satellite view you can see the moat curling around the old town. The Bell Tower and Nan Dajie pins are approximate.</p>
       </div>
       <div class="l-zh">
         <h3>老城区与濠河</h3>
@@ -124,9 +125,10 @@ nav: false
           <li><b>钟楼</b>：建于 1910 年代的西式钟楼，立在元代谯楼之前，机械钟由英国 J B Joyce 公司制造。</li>
           <li><b>天宁寺</b>：始建于 <b>863 年</b>，是城里最古老的寺庙。</li>
           <li><b>南通中学</b>：<b>1909 年</b>由张謇创办，是南通第一所新式中学，至今仍是江苏知名的高中。</li>
+          <li><b>南大街</b>：从钟楼往南的老城主街，至今仍是南通最繁华的商业街。</li>
           <li><b>寺街和西南营</b>：至今仍有人居住的老街巷。</li>
         </ul>
-        <p class="nt-note">在卫星图上能看到濠河绕着老城一圈。钟楼的标点为大致位置。</p>
+        <p class="nt-note">在卫星图上能看到濠河绕着老城一圈。钟楼和南大街的标点为大致位置。</p>
       </div>
     </article>
 
@@ -166,11 +168,15 @@ nav: false
         <h3>Langshan 狼山, the five hills</h3>
         <p>On the riverbank south of the city rise five small hills: Langshan, Junshan, Jianshan, Ma'anshan and Huangnishan. Langshan, at about <b>107 m</b>, is the tallest. On its summit is <b>Guangjiao Temple</b>, founded in <b>669</b>. It's a short climb with a wide view of the Yangtze.</p>
         <p>The five hills are now a national forest park. Locals also call Nantong <b>紫琅 (Zilang)</b>, an old name that comes from Langshan.</p>
+        <p>West of the hills, <b>Binjiang Park 滨江公园</b> runs along the river. What used to be port and industrial shoreline is now a waterfront green belt for walking, cycling and watching the Yangtze.</p>
+        <p class="nt-note">The Binjiang Park pin is approximate.</p>
       </div>
       <div class="l-zh">
         <h3>狼山：江边五山</h3>
         <p>城南长江边有五座小山：狼山、军山、剑山、马鞍山和黄泥山。狼山最高，约 <b>107 米</b>，山顶的<b>广教寺</b>始建于 <b>669 年</b>。爬上去不费什么力气，却能俯瞰开阔的长江。</p>
         <p>五山如今是国家森林公园。南通的别称<b>“紫琅”</b>，也来自狼山。</p>
+        <p>五山西侧沿江是<b>滨江公园</b>。昔日的港口和工业岸线，如今变成了可以散步、骑行、看长江的亲水绿带。</p>
+        <p class="nt-note">滨江公园的标点为大致位置。</p>
       </div>
     </article>
 

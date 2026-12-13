@@ -37,6 +37,9 @@
       photo: "Nantong skyline flanking the Hao River.jpg",
       den: "The ancient moat around the old town, about 10 km long: the city's \"emerald necklace.\"",
       dzh: "环绕老城的古护城河，周长约 10 公里，被称为南通的“翡翠项链”。" },
+    { ll: [32.0182, 120.8637], en: "Nan Dajie", zh: "南大街", g: "old", dir: "left", approx: true,
+      den: "The old town's main shopping street, running south from the Bell Tower; Nantong's busiest commercial street.",
+      dzh: "从钟楼往南延伸的老城主街，南通最繁华的商业街。" },
     { ll: [32.0105, 120.8763], en: "Textile Museum", zh: "南通纺织博物馆", g: "old", dir: "right",
       den: "A museum of the textile industry that made modern Nantong.",
       dzh: "讲述成就近代南通的纺织工业的博物馆。" },
@@ -53,6 +56,9 @@
       photo: "Nantong Langshan Scenic Spot (Wolf Hill).jpg",
       den: "About 107 m high, with Guangjiao Temple (founded 669) on the summit.",
       dzh: "海拔约 107 米，山顶的广教寺始建于 669 年。" },
+    { ll: [31.9585, 120.869], en: "Binjiang Park", zh: "滨江公园", g: "lang", dir: "left", approx: true,
+      den: "A riverside park on the Yangtze at the foot of the five hills; the former port shoreline is now a waterfront green belt.",
+      dzh: "五山脚下的长江滨江公园，昔日的港口岸线如今变成了亲水绿带。" },
     { ll: [32.0035, 120.7135], en: "Shanghai–Suzhou–Nantong Bridge (2020)", zh: "沪苏通长江公铁大桥", g: "bridge", dir: "left",
       photo: "Husutong Yangtze River Bridge1.JPG",
       den: "The world's first rail-and-road cable-stayed bridge with a main span over 1 km.",
@@ -73,7 +79,7 @@
     oldtown: { center: [32.0175, 120.8635], zoom: 15, focus: "崇川区", groups: ["old"] },
     tangzha: { center: [32.045, 120.835], zoom: 13, focus: "崇川区", groups: ["tangzha", "old"] },
     newtown: { center: [31.976, 120.915], zoom: 13, focus: "崇川区", groups: ["new", "old"] },
-    langshan: { center: [31.958, 120.893], zoom: 14, focus: "崇川区", groups: ["lang"] },
+    langshan: { center: [31.957, 120.884], zoom: 14, focus: "崇川区", groups: ["lang"] },
     beyond: { center: [32.17, 121.08], zoom: 9, fit: true, focus: null, groups: ["bridge"] },
   };
 

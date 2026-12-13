@@ -100,6 +100,18 @@
       };
     });
     const pins = PLACES.filter((pl) => v.groups.includes(pl[4]));
+    const tipFormatter = (x) => {
+      if (x.componentType === "geo" || x.seriesType === "map") {
+        const d = DISTRICTS[x.name];
+        if (!d) return "";
+        return `<b>${d.en}</b> ${x.name}<br><span style="opacity:.7">${d.type}</span><br><span style="display:inline-block;max-width:220px;white-space:normal">${d.note}</span>`;
+      }
+      if (x.seriesName === "places") {
+        const pl = x.data.pl;
+        return `<b>${pl[2]}</b><br>${pl[3]}${pl[5] ? '<br><span style="opacity:.6">approximate location</span>' : ""}`;
+      }
+      return "";
+    };
     return {
       backgroundColor: "transparent",
       animationDurationUpdate: 300,
@@ -109,21 +121,11 @@
         backgroundColor: isDark() ? "#1f2430" : "#fff",
         borderColor: isDark() ? "#3a4252" : "#e5e7eb",
         textStyle: { color: p.text },
-        formatter: (x) => {
-          if (x.componentType === "geo" || x.seriesType === "map") {
-            const d = DISTRICTS[x.name];
-            if (!d) return "";
-            return `<b>${d.en}</b> ${x.name}<br><span style="opacity:.7">${d.type}</span><br><span style="display:inline-block;max-width:220px;white-space:normal">${d.note}</span>`;
-          }
-          if (x.seriesName === "places") {
-            const pl = x.data.pl;
-            return `<b>${pl[2]}</b><br>${pl[3]}${pl[5] ? '<br><span style="opacity:.6">approximate location</span>' : ""}`;
-          }
-          return "";
-        },
+        formatter: tipFormatter,
       },
       geo: {
         map: "nantong",
+        tooltip: { show: true, formatter: tipFormatter },
         roam: true,
         center: viewState.center,
         zoom: viewState.zoom,

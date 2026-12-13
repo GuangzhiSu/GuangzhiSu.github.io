@@ -152,13 +152,15 @@ nav: false
         <h3>The new town 新城区</h3>
         <p>East of the old town, the city has grown a new center. The <b>municipal government</b> and the CBD sit along Century Avenue (世纪大道).</p>
         <p>About 2 km further east is the <b>Central Innovation Zone</b>, a 17 km² district built around the gourd-shaped <b>Zilang Lake 紫琅湖</b>, whose shape echoes the old moat. On its shore stand the <b>Nantong Grand Theatre</b>, designed by Paul Andreu with five halls shaped like flower petals, and the Nantong Art Museum.</p>
-        <p class="nt-note">The Grand Theatre pin is approximate; Zilang Lake is the water just west of it.</p>
+        <p>Just south of the CBD are the <b>Nantong Library</b>, the <b>Sports &amp; Exhibition Center</b> (the "Southern Bird's Nest", opened in 2006 with China's first giant retractable stadium roof) and the main campus of <b>Nantong University</b>, all along Metro Line 1.</p>
+        <p class="nt-note">The Grand Theatre, library, stadium and university pins are approximate; Zilang Lake is the water just west of the theatre.</p>
       </div>
       <div class="l-zh">
         <h3>新城区</h3>
         <p>老城以东，南通长出了一个新的中心。<b>市政府</b>和中央商务区沿世纪大道分布。</p>
         <p>再往东约 2 公里是<b>中央创新区</b>，规划面积约 17 平方公里，围绕形似葫芦的<b>紫琅湖</b>而建，湖的形状正是在呼应老城的濠河。湖畔有保罗·安德鲁设计的<b>南通大剧院</b>（五个演出厅像五片花瓣）和南通美术馆。</p>
-        <p class="nt-note">大剧院的标点为大致位置，紫琅湖就在它的西侧。</p>
+        <p>CBD 南边还有<b>南通市图书馆</b>、<b>体育会展中心</b>（“南鸟巢”，2006 年建成，国内首座巨型活动开启式屋盖体育场）和<b>南通大学</b>啬园主校区，都在地铁 1 号线沿线。</p>
+        <p class="nt-note">大剧院、图书馆、体育会展中心和南通大学的标点为大致位置，紫琅湖就在大剧院西侧。</p>
       </div>
     </article>
 
@@ -169,14 +171,16 @@ nav: false
         <p>On the riverbank south of the city rise five small hills: Langshan, Junshan, Jianshan, Ma'anshan and Huangnishan. Langshan, at about <b>107 m</b>, is the tallest. On its summit is <b>Guangjiao Temple</b>, founded in <b>669</b>. It's a short climb with a wide view of the Yangtze.</p>
         <p>The five hills are now a national forest park. Locals also call Nantong <b>紫琅 (Zilang)</b>, an old name that comes from Langshan.</p>
         <p>West of the hills, <b>Binjiang Park 滨江公园</b> runs along the river. What used to be port and industrial shoreline is now a waterfront green belt for walking, cycling and watching the Yangtze.</p>
-        <p class="nt-note">The Binjiang Park pin is approximate.</p>
+        <p>At the foot of Junshan is the <b>Nantong Botanical Garden 南通植物园</b>.</p>
+        <p class="nt-note">The Binjiang Park and Botanical Garden pins are approximate.</p>
       </div>
       <div class="l-zh">
         <h3>狼山：江边五山</h3>
         <p>城南长江边有五座小山：狼山、军山、剑山、马鞍山和黄泥山。狼山最高，约 <b>107 米</b>，山顶的<b>广教寺</b>始建于 <b>669 年</b>。爬上去不费什么力气，却能俯瞰开阔的长江。</p>
         <p>五山如今是国家森林公园。南通的别称<b>“紫琅”</b>，也来自狼山。</p>
         <p>五山西侧沿江是<b>滨江公园</b>。昔日的港口和工业岸线，如今变成了可以散步、骑行、看长江的亲水绿带。</p>
-        <p class="nt-note">滨江公园的标点为大致位置。</p>
+        <p>军山脚下还有<b>南通植物园</b>。</p>
+        <p class="nt-note">滨江公园和植物园的标点为大致位置。</p>
       </div>
     </article>
 
@@ -185,10 +189,12 @@ nav: false
       <div class="l-en">
         <h3>Beyond the core</h3>
         <p>Every part of Nantong has its own character. Hover or tap any district on the map, or look through the cards below.</p>
+        <p>Flying in? <b>Xingdong International Airport 南通兴东国际机场</b> is in Tongzhou, about 10 km from the city center and roughly 100 km from Shanghai Hongqiao.</p>
       </div>
       <div class="l-zh">
         <h3>主城之外</h3>
         <p>南通的每个区县都有自己的样子。在地图上悬停或点按任意区县，或者看看下面的卡片。</p>
+        <p>坐飞机来的话，<b>南通兴东国际机场</b>在通州区，距市区约 10 公里，距上海虹桥约 100 公里。</p>
       </div>
     </article>
 

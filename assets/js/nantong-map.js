@@ -34,11 +34,11 @@
   const VIEWS = {
     city: { center: [121.08, 32.17], zoom: 1.0, focus: null, groups: ["bridge"] },
     river: { center: [120.9, 31.9], zoom: 2.2, focus: null, groups: ["bridge"] },
-    chongchuan: { center: [120.9, 31.98], zoom: 4.2, focus: "崇川区", groups: ["old", "tangzha", "new", "lang"] },
-    oldtown: { center: [120.864, 32.0175], zoom: 26, focus: "崇川区", groups: ["old"], ring: true },
+    chongchuan: { center: [120.905, 31.975], zoom: 3.6, focus: "崇川区", groups: ["old", "tangzha", "new", "lang"] },
+    oldtown: { center: [120.865, 32.0175], zoom: 24, focus: "崇川区", groups: ["old"], ring: true },
     tangzha: { center: [120.83, 32.045], zoom: 11, focus: "崇川区", groups: ["tangzha", "old"], ring: true },
-    newtown: { center: [120.9, 31.985], zoom: 14, focus: "崇川区", groups: ["new", "old"], ring: true },
-    langshan: { center: [120.89, 31.97], zoom: 13, focus: "崇川区", groups: ["lang", "new"] },
+    newtown: { center: [120.893, 31.995], zoom: 10, focus: "崇川区", groups: ["new", "old"], ring: true },
+    langshan: { center: [120.89, 31.968], zoom: 10, focus: "崇川区", groups: ["lang", "new"] },
     beyond: { center: [121.08, 32.17], zoom: 1.0, focus: null, groups: ["bridge"], allLabels: true },
   };
 
@@ -75,12 +75,19 @@
       const dimmed = v.focus && name !== v.focus;
       return {
         name,
-        itemStyle: {
-          areaColor: isFocus ? p.focus : dimmed ? p.dim : p.land,
-          opacity: isFocus ? (v.focus ? 0.28 : 0.85) : 1,
-          borderColor: p.border,
-          borderWidth: isFocus ? 2 : 1,
-        },
+        itemStyle: v.focus
+          ? {
+              areaColor: name === v.focus ? p.land : p.dim,
+              borderColor: name === v.focus ? p.focus : p.border,
+              borderWidth: name === v.focus ? 2.5 : 1,
+              opacity: name === v.focus ? 1 : 0.7,
+            }
+          : {
+              areaColor: isFocus ? p.focus : p.land,
+              opacity: isFocus ? 0.85 : 1,
+              borderColor: p.border,
+              borderWidth: isFocus ? 2 : 1,
+            },
         label: {
           show: !v.focus || name === v.focus ? (v.focus ? v.zoom < 6 : true) : false,
           formatter: () => `${d.en}\n{zh|${name}}`,
@@ -131,6 +138,19 @@
         regions,
       },
       series: [
+        {
+          name: "oldtownFill",
+          type: "custom",
+          coordinateSystem: "geo",
+          silent: true,
+          data: v.ring ? [0] : [],
+          renderItem: (params, api) => ({
+            type: "polygon",
+            shape: { points: ringCoords().map((c) => api.coord(c)) },
+            style: { fill: isDark() ? "rgba(96,165,250,0.16)" : "rgba(37,99,235,0.10)" },
+          }),
+          zlevel: 1,
+        },
         {
           name: "oldtown",
           type: "lines",

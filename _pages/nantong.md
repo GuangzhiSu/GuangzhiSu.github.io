@@ -4,8 +4,7 @@ permalink: /nantong/
 title: Nantong 南通
 description: My hometown, where the Yangtze River meets the Yellow Sea.
 nav: false
-chart:
-  echarts: true
+map: true
 ---
 
 <div class="nt">
@@ -35,7 +34,7 @@ chart:
       <button type="button" class="nt-chip" data-view="langshan">Langshan</button>
     </div>
     <div id="nt-map" class="nt-map" data-geo="{{ '/assets/json/maps/nantong.json' | relative_url }}"></div>
-    <p class="nt-hint"><i class="fa-solid fa-hand-pointer"></i> Hover or tap a district · drag and scroll to explore · click Chongchuan to zoom in</p>
+    <p class="nt-hint"><i class="fa-solid fa-satellite"></i> Satellite view · hover or tap a district · drag to pan, use + / − to zoom · switch to street map at top right</p>
   </div>
 
   <div class="nt-steps">
@@ -71,7 +70,7 @@ chart:
         <li><b>Tianning Temple 天宁寺</b>: first built in <b>863</b>, the oldest temple in the city.</li>
         <li><b>Sijie 寺街 and Xinanying 西南营</b>: lanes of old houses that people still live in.</li>
       </ul>
-      <p class="nt-note">The dashed ring shows roughly where the moat is. It is not an exact survey.</p>
+      <p class="nt-note">On the satellite view you can see the moat curling around the old town. The Bell Tower pin is approximate.</p>
     </article>
 
     <article class="nt-step" data-view="tangzha">
@@ -86,7 +85,7 @@ chart:
       <h3>The new town 新城区</h3>
       <p>East of the old town, the city has grown a new center. The <b>municipal government</b> and the CBD sit along Century Avenue (世纪大道).</p>
       <p>About 2 km further east is the <b>Central Innovation Zone</b>, a 17 km² district built around the gourd-shaped <b>Zilang Lake 紫琅湖</b>, whose shape echoes the old moat. On its shore stand the <b>Nantong Grand Theatre</b>, designed by Paul Andreu with five halls shaped like flower petals, and the Nantong Art Museum.</p>
-      <p class="nt-note">Zilang Lake's pin marks its approximate position.</p>
+      <p class="nt-note">The Grand Theatre pin is approximate; Zilang Lake is the water just west of it.</p>
     </article>
 
     <article class="nt-step" data-view="langshan">
@@ -128,7 +127,8 @@ chart:
     <li><a href="https://www.news.cn/local/20240422/a15ee57ed75a4214913efc0cc52e1ec1/c.html" target="_blank" rel="noopener">Xinhua on Tangzha</a> and <a href="https://m.thepaper.cn/newsDetail_forward_13641032" target="_blank" rel="noopener">"China's first modern city"</a></li>
     <li><a href="https://regional.chinadaily.com.cn/nantong/2018-07/17/c_255881.htm" target="_blank" rel="noopener">Bell Tower</a>, <a href="https://regional.chinadaily.com.cn/nantong/2018-07/19/c_256666.htm" target="_blank" rel="noopener">Tianning Temple</a>, <a href="https://en.wikipedia.org/wiki/Langshan_(Nantong)" target="_blank" rel="noopener">Langshan</a>, <a href="https://en.wikipedia.org/wiki/Guangjiao_Temple_(Nantong)" target="_blank" rel="noopener">Guangjiao Temple</a></li>
     <li><a href="http://m.banyuetan.org/dfgc/detail/20181129/1000200033136151543474751899422663_1.html" target="_blank" rel="noopener">Central Innovation Zone</a> and <a href="https://www.gooood.cn/en/nantong-grand-theatre-by-biad-paul-andreu-plus-project.htm" target="_blank" rel="noopener">Nantong Grand Theatre</a></li>
-    <li>Boundaries: DataV.GeoAtlas via <a href="https://github.com/lyhmyd1211/GeoMapData_CN" target="_blank" rel="noopener">GeoMapData_CN</a>, merged to current divisions.</li>
+    <li>Satellite imagery: Esri World Imagery (Esri, Maxar, Earthstar Geographics).</li>
+    <li>Boundaries: DataV.GeoAtlas via <a href="https://github.com/lyhmyd1211/GeoMapData_CN" target="_blank" rel="noopener">GeoMapData_CN</a>, merged to current divisions and converted to WGS-84.</li>
   </ul>
 </section>
 

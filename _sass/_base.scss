@@ -3024,3 +3024,69 @@ body:has(.nt) .post-header {
     white-space: nowrap;
   }
 }
+
+// Nantong satellite map (Leaflet)
+.nt .nt-map.leaflet-container {
+  background: #0b1320;
+  font-family: inherit;
+}
+
+.leaflet-tooltip.nt-tt {
+  max-width: 260px;
+  white-space: normal;
+  padding: 0.5rem 0.7rem;
+  border: none;
+  border-radius: 0.5rem;
+  background: rgba(17, 24, 39, 0.92);
+  color: #f9fafb;
+  font-size: 0.82rem;
+  line-height: 1.45;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+
+  &::before {
+    display: none;
+  }
+
+  .nt-tt-type {
+    color: #fbbf24;
+    font-size: 0.75rem;
+    font-weight: 600;
+  }
+
+  .nt-tt-note {
+    color: #d1d5db;
+  }
+}
+
+.leaflet-tooltip.nt-label {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  border: none;
+  background: transparent;
+  box-shadow: none;
+  color: #ffffff;
+  font-size: 0.78rem;
+  line-height: 1.25;
+  text-shadow:
+    0 0 3px rgba(0, 0, 0, 0.95),
+    0 1px 2px rgba(0, 0, 0, 0.9);
+
+  &::before {
+    display: none;
+  }
+
+  b {
+    font-weight: 700;
+  }
+
+  span {
+    font-size: 0.7rem;
+    opacity: 0.9;
+  }
+}
+
+.nt .leaflet-control-layers,
+.nt .leaflet-bar a {
+  border-radius: 0.4rem;
+}

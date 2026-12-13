@@ -21,8 +21,8 @@
     [120.8615, 32.0255, "Tianning Temple", "天宁寺", "old", true],
     [120.8763, 32.0105, "Textile Museum", "南通纺织博物馆", "old", false],
     [120.8102, 32.0635, "Dasheng Cotton Mill", "大生纱厂", "tangzha", true],
-    [120.894, 31.981, "Municipal Government / CBD", "市政府 · 中央商务区", "new", false],
-    [120.918, 31.985, "Zilang Lake & Grand Theatre", "紫琅湖 · 南通大剧院", "new", true],
+    [120.894, 31.981, "Municipal Government / CBD", "市政府 · 中央商务区", "new", false, "left"],
+    [120.918, 31.985, "Zilang Lake & Grand Theatre", "紫琅湖 · 南通大剧院", "new", true, "bottom"],
     [120.8954, 31.9547, "Langshan & Guangjiao Temple", "狼山 · 广教寺", "lang", false],
     [120.7135, 32.0035, "Shanghai–Suzhou–Nantong Bridge (2020)", "沪苏通长江公铁大桥", "bridge", false],
     [121.0022, 31.7894, "Sutong Bridge (2008)", "苏通长江大桥", "bridge", false],
@@ -165,7 +165,7 @@
           name: "places",
           type: "effectScatter",
           coordinateSystem: "geo",
-          data: pins.map((pl) => ({ value: [pl[0], pl[1]], pl })),
+          data: pins.map((pl) => ({ value: [pl[0], pl[1]], pl, label: pl[6] ? { position: pl[6] } : undefined })),
           symbolSize: (val, params) => (params.data.pl[4] === "bridge" ? 9 : 11),
           rippleEffect: { scale: 3, brushType: "stroke" },
           itemStyle: { color: p.pin, borderColor: "#fff", borderWidth: 1.5 },
@@ -227,7 +227,7 @@
         const visible = entries.filter((e) => e.isIntersecting).sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
         if (visible && visible.target.dataset.view !== current) flyTo(visible.target.dataset.view);
       },
-      { rootMargin: "-45% 0px -45% 0px", threshold: [0, 0.01] }
+      { rootMargin: window.innerWidth < 992 ? "-72% 0px -18% 0px" : "-45% 0px -45% 0px", threshold: [0, 0.01] }
     );
     steps.forEach((s) => io.observe(s));
 

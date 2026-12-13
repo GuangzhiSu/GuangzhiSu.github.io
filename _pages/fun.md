@@ -30,9 +30,18 @@ chart:
   <div class="fun-fact">
     <span class="fun-emoji">✈️</span>
     <strong>Traveler</strong>
-    <span>Born in Nantong, college in Suzhou, now in Pittsburgh. The globe below shows where else I've been.</span>
+    <span>Born in <a href="{{ '/nantong/' | relative_url }}">Nantong</a>, college in Suzhou, now in Pittsburgh. The globe below shows where else I've been.</span>
   </div>
 </div>
+
+<a class="hometown-card" href="{{ '/nantong/' | relative_url }}">
+  <span class="hometown-emoji">🏠</span>
+  <div>
+    <strong>My hometown: Nantong 南通</strong>
+    <span>An interactive map tour from the whole city into Chongchuan, the old town, and more</span>
+  </div>
+  <span class="hometown-go">Explore <i class="fa-solid fa-arrow-right"></i></span>
+</a>
 
 <h2 class="fun-section-title">places I've been</h2>
 

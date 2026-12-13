@@ -2650,3 +2650,362 @@ figure.cover {
     display: none;
   }
 }
+
+// Nantong hometown page
+
+.nt {
+  .nt-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  .nt-hero {
+    margin: 0.75rem 0 2rem;
+  }
+
+  .nt-kicker {
+    margin: 0;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--global-theme-color);
+  }
+
+  .nt-title {
+    font-size: 3rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    margin: 0.2rem 0 0.75rem;
+
+    span {
+      font-weight: 400;
+      color: var(--global-text-color-light);
+    }
+
+    @media (max-width: 576px) {
+      font-size: 2.2rem;
+    }
+  }
+
+  .nt-lead {
+    max-width: 760px;
+    font-size: 1.12rem;
+    line-height: 1.7;
+  }
+
+  .nt-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.75rem;
+    margin-top: 1.25rem;
+
+    @media (max-width: 768px) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    div {
+      padding: 0.9rem 1rem;
+      border: 1px solid var(--global-divider-color);
+      border-radius: 0.8rem;
+    }
+
+    strong {
+      display: block;
+      font-size: 1.6rem;
+      line-height: 1.2;
+      color: var(--global-theme-color);
+    }
+
+    span {
+      font-size: 0.82rem;
+      color: var(--global-text-color-light);
+    }
+  }
+
+  // Scrollytelling: map pinned on the right, steps scroll on the left
+  .nt-story {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: 2rem;
+    align-items: start;
+
+    @media (max-width: 991.98px) {
+      display: block;
+    }
+  }
+
+  .nt-sticky {
+    grid-column: 2;
+    grid-row: 1;
+    position: sticky;
+    top: 4.5rem;
+    z-index: 2;
+
+    @media (max-width: 991.98px) {
+      top: 3.5rem;
+      background: var(--global-bg-color);
+      padding-bottom: 0.4rem;
+    }
+  }
+
+  .nt-steps {
+    grid-column: 1;
+    grid-row: 1;
+    padding: 20vh 0 30vh;
+
+    @media (max-width: 991.98px) {
+      padding: 2rem 0 10vh;
+    }
+  }
+
+  .nt-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-bottom: 0.6rem;
+
+    @media (max-width: 991.98px) {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      padding-bottom: 0.2rem;
+    }
+  }
+
+  .nt-chip {
+    flex-shrink: 0;
+    padding: 0.3rem 0.85rem;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 999px;
+    background: var(--global-bg-color);
+    color: var(--global-text-color);
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+
+    &:hover {
+      border-color: var(--global-theme-color);
+      color: var(--global-theme-color);
+    }
+
+    &.active {
+      background: var(--global-theme-color);
+      border-color: var(--global-theme-color);
+      color: var(--global-hover-text-color, #fff);
+    }
+  }
+
+  .nt-map {
+    width: 100%;
+    height: calc(100vh - 11rem);
+    min-height: 420px;
+    max-height: 760px;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 1rem;
+    background:
+      radial-gradient(circle at 70% 30%, rgba(96, 165, 250, 0.1), transparent 60%),
+      var(--global-code-bg-color);
+    overflow: hidden;
+
+    @media (max-width: 991.98px) {
+      height: 46vh;
+      min-height: 280px;
+    }
+  }
+
+  .nt-error {
+    padding: 2rem;
+    text-align: center;
+    color: var(--global-text-color-light);
+  }
+
+  .nt-hint {
+    margin: 0.45rem 0 0;
+    font-size: 0.78rem;
+    color: var(--global-text-color-light);
+    text-align: center;
+  }
+
+  .nt-step {
+    position: relative;
+    margin-bottom: 45vh;
+    padding: 1.25rem 1.4rem;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 1rem;
+    background: var(--global-bg-color);
+    opacity: 0.45;
+    transition:
+      opacity 0.35s ease,
+      border-color 0.35s ease,
+      box-shadow 0.35s ease;
+
+    &.is-active {
+      opacity: 1;
+      border-color: var(--global-theme-color);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.1);
+    }
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+
+    @media (max-width: 991.98px) {
+      margin-bottom: 55vh;
+    }
+
+    h3 {
+      font-size: 1.3rem;
+      font-weight: 700;
+      margin: 0.3rem 0 0.7rem;
+    }
+
+    p {
+      line-height: 1.7;
+    }
+  }
+
+  .nt-step-num {
+    font-size: 0.8rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    color: var(--global-theme-color);
+  }
+
+  .nt-list {
+    padding-left: 1.1rem;
+    line-height: 1.65;
+
+    li {
+      margin-bottom: 0.45rem;
+    }
+  }
+
+  .nt-note {
+    font-size: 0.82rem;
+    color: var(--global-text-color-light);
+    font-style: italic;
+    margin-bottom: 0;
+  }
+
+  // District cards
+  .nt-districts {
+    margin-top: 3rem;
+
+    h3 {
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+  }
+
+  .nt-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 0.75rem;
+  }
+
+  .nt-card {
+    padding: 1rem 1.1rem;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 0.9rem;
+    transition:
+      border-color 0.3s ease,
+      box-shadow 0.3s ease;
+
+    strong {
+      display: block;
+      font-size: 1.05rem;
+
+      span {
+        font-weight: 400;
+        color: var(--global-text-color-light);
+      }
+    }
+
+    em {
+      font-style: normal;
+      font-size: 0.78rem;
+      color: var(--global-theme-color);
+      font-weight: 600;
+    }
+
+    p {
+      margin: 0.4rem 0 0;
+      font-size: 0.9rem;
+      color: var(--global-text-color-light);
+      line-height: 1.55;
+    }
+
+    &.is-home {
+      border-color: var(--global-theme-color);
+    }
+
+    &.flash {
+      border-color: var(--global-theme-color);
+      box-shadow: 0 0 0 4px rgba(181, 9, 172, 0.15);
+    }
+  }
+
+  .nt-sources {
+    margin-top: 2.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--global-divider-color);
+    font-size: 0.85rem;
+    color: var(--global-text-color-light);
+
+    h4 {
+      font-size: 0.95rem;
+      font-weight: 700;
+    }
+
+    ul {
+      padding-left: 1.1rem;
+    }
+  }
+}
+
+// Link to the hometown page from the fun page
+.hometown-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 0 0 2rem;
+  padding: 1rem 1.25rem;
+  border-radius: 1rem;
+  border: 1px solid var(--global-theme-color);
+  background: linear-gradient(135deg, rgba(181, 9, 172, 0.07), rgba(38, 152, 186, 0.07));
+  color: var(--global-text-color);
+  text-decoration: none;
+  transition: transform 0.2s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    text-decoration: none;
+    color: var(--global-text-color);
+  }
+
+  .hometown-emoji {
+    font-size: 2rem;
+  }
+
+  strong {
+    display: block;
+    font-size: 1.1rem;
+  }
+
+  span {
+    font-size: 0.9rem;
+    color: var(--global-text-color-light);
+  }
+
+  .hometown-go {
+    margin-left: auto;
+    font-weight: 600;
+    color: var(--global-theme-color);
+    white-space: nowrap;
+  }
+}

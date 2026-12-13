@@ -6,7 +6,7 @@ description: My hometown, where the Yangtze River meets the Yellow Sea.
 nav: false
 ---
 
-<link rel="stylesheet" href="{{ '/assets/vendor/leaflet/leaflet.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/libs-leaflet/leaflet.css' | relative_url }}">
 
 <div class="nt" id="nt-root" data-lang="en">
 
@@ -252,5 +252,5 @@ nav: false
 
 </div>
 
-<script src="{{ '/assets/vendor/leaflet/leaflet.js' | relative_url }}"></script>
+<script src="{{ '/assets/libs-leaflet/leaflet.js' | relative_url }}"></script>
 <script src="{{ '/assets/js/nantong-map.js' | relative_url | bust_file_cache }}"></script>

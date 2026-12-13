@@ -6,13 +6,13 @@
 (function () {
   // ---------------- data ----------------
   const DISTRICTS = {
-    崇川区: { en: "Chongchuan", type: "District", note: "The city core. Formed in July 2020 by merging the old Chongchuan and Gangzha districts.", home: true },
-    通州区: { en: "Tongzhou", type: "District", note: "Wraps around the core to the north and east; the north end of the Shanghai–Suzhou–Nantong Yangtze bridge lands here." },
-    海门区: { en: "Haimen", type: "District", note: "A county-level city until 2020. Zhang Jian's hometown of Changle is here." },
-    启东市: { en: "Qidong", type: "County-level city", note: "The eastern tip, where the Yangtze River meets the sea at Yuantuojiao." },
-    如东县: { en: "Rudong", type: "County", note: "A long stretch of Yellow Sea coastline on the city's north side." },
-    如皋市: { en: "Rugao", type: "County-level city", note: "Famous for longevity and for Shuihui Garden (水绘园)." },
-    海安市: { en: "Hai'an", type: "County-level city", note: "The western gateway, bordering Taizhou and Yancheng." },
+    崇川区: { en: "Chongchuan", type: "District", note: "The city core. Formed in July 2020 by merging the old Chongchuan and Gangzha districts.", zhType: "区", zhNote: "主城区。2020 年 7 月由原崇川区和港闸区合并设立。", home: true },
+    通州区: { en: "Tongzhou", type: "District", note: "Wraps around the core to the north and east; the north end of the Shanghai–Suzhou–Nantong Yangtze bridge lands here.", zhType: "区", zhNote: "环绕主城的北面和东面，沪苏通长江公铁大桥的北岸就在这里。" },
+    海门区: { en: "Haimen", type: "District", note: "A county-level city until 2020. Zhang Jian's hometown of Changle is here.", zhType: "区", zhNote: "2020 年前是县级市。张謇的家乡常乐镇在这里。" },
+    启东市: { en: "Qidong", type: "County-level city", note: "The eastern tip, where the Yangtze River meets the sea at Yuantuojiao.", zhType: "县级市", zhNote: "南通最东端，长江在圆陀角汇入大海。" },
+    如东县: { en: "Rudong", type: "County", note: "A long stretch of Yellow Sea coastline on the city's north side.", zhType: "县", zhNote: "南通北部一段很长的黄海海岸线。" },
+    如皋市: { en: "Rugao", type: "County-level city", note: "Famous for longevity and for Shuihui Garden (水绘园).", zhType: "县级市", zhNote: "以长寿和水绘园闻名。" },
+    海安市: { en: "Hai'an", type: "County-level city", note: "The western gateway, bordering Taizhou and Yancheng.", zhType: "县级市", zhNote: "南通的西大门，与泰州、盐城相邻。" },
   };
 
   // [lat, lng, name, zh, group, approximate?, label direction]
@@ -43,6 +43,8 @@
   const theme = () => getComputedStyle(document.documentElement).getPropertyValue("--global-theme-color").trim() || "#b509ac";
 
   let map, districtLayer, placeLayer, current = "city";
+  const root = () => document.getElementById("nt-root");
+  const lang = () => (root() && root().getAttribute("data-lang") === "zh" ? "zh" : "en");
 
   // ---------------- districts ----------------
   function districtStyle(feature) {
@@ -71,6 +73,7 @@
   function tooltipHtml(name) {
     const d = DISTRICTS[name];
     if (!d) return name;
+    if (lang() === "zh") return `<b>${name}</b> ${d.en}<br><span class="nt-tt-type">${d.zhType}</span><br><span class="nt-tt-note">${d.zhNote}</span>`;
     return `<b>${d.en}</b> ${name}<br><span class="nt-tt-type">${d.type}</span><br><span class="nt-tt-note">${d.note}</span>`;
   }
 
@@ -110,7 +113,8 @@
         fillOpacity: 1,
         className: "nt-pin",
       });
-      m.bindTooltip(`<b>${p[2]}</b><span>${p[3]}${p[5] ? " · approx." : ""}</span>`, {
+      const label = lang() === "zh" ? `<b>${p[3]}</b><span>${p[2]}${p[5] ? " · 大致位置" : ""}</span>` : `<b>${p[2]}</b><span>${p[3]}${p[5] ? " · approx." : ""}</span>`;
+      m.bindTooltip(label, {
         permanent: true,
         direction: p[6] || "right",
         offset: p[6] === "left" ? [-8, 0] : [8, 0],
@@ -156,7 +160,20 @@
     document.querySelectorAll(".nt-chip").forEach((b) => b.addEventListener("click", () => goToStep(b.dataset.view)));
   }
 
+  function setLang(l) {
+    root().setAttribute("data-lang", l);
+    try { localStorage.setItem("nt-lang", l); } catch (e) {}
+    document.documentElement.setAttribute("lang", l === "zh" ? "zh-CN" : "en");
+    if (districtLayer) districtLayer.eachLayer((layer) => layer.setTooltipContent(tooltipHtml(layer.feature.properties.name)));
+    if (placeLayer) drawPlaces();
+  }
+
+  function setupLang() {
+    document.querySelectorAll(".nt-lang-toggle").forEach((b) => b.addEventListener("click", () => setLang(lang() === "zh" ? "en" : "zh")));
+  }
+
   function init() {
+    setupLang();
     const el = document.getElementById("nt-map");
     if (!el) return;
     if (typeof L === "undefined") {

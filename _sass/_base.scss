@@ -3090,3 +3090,55 @@ body:has(.nt) .post-header {
 .nt .leaflet-bar a {
   border-radius: 0.4rem;
 }
+
+// Nantong page: bilingual toggle
+.nt[data-lang="en"] .l-zh,
+.nt[data-lang="zh"] .l-en {
+  display: none !important;
+}
+
+.nt {
+  .nt-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .nt-lang-toggle {
+    padding: 0.3rem 0.9rem;
+    border: 1px solid var(--global-theme-color);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--global-theme-color);
+    font-size: 0.88rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+
+    &:hover {
+      background: var(--global-theme-color);
+      color: var(--global-hover-text-color, #fff);
+    }
+  }
+
+  .nt-chip.nt-lang-mini {
+    margin-left: auto;
+    border-color: var(--global-theme-color);
+    color: var(--global-theme-color);
+    font-weight: 600;
+  }
+
+  .nt-title small {
+    font-size: 0.6em;
+    font-weight: 400;
+    color: var(--global-text-color-light);
+  }
+
+  &[data-lang="zh"] {
+    .nt-lead,
+    .nt-step p,
+    .nt-list {
+      line-height: 1.85;
+    }
+  }
+}

@@ -15,19 +15,56 @@
     海安市: { en: "Hai'an", type: "County-level city", note: "The western gateway, bordering Taizhou and Yancheng.", zhType: "县级市", zhNote: "南通的西大门，与泰州、盐城相邻。" },
   };
 
-  // [lat, lng, name, zh, group, approximate?, label direction]
+  // Places. photo = Wikimedia Commons file name (hot-linked with credit).
   const PLACES = [
-    [32.0132, 120.8648, "Nantong Museum", "南通博物苑", "old", false, "right"],
-    [32.0186, 120.8604, "Bell Tower", "钟楼", "old", true, "left"],
-    [32.0225, 120.8589, "Tianning Temple", "天宁寺", "old", false, "left"],
-    [32.0105, 120.8763, "Textile Museum", "南通纺织博物馆", "old", false, "right"],
-    [32.0635, 120.8102, "Dasheng Cotton Mill", "大生纱厂", "tangzha", true, "right"],
-    [31.981, 120.894, "Municipal Government / CBD", "市政府 · 中央商务区", "new", false, "left"],
-    [31.9683, 120.939, "Grand Theatre · Zilang Lake", "南通大剧院 · 紫琅湖", "new", true, "right"],
-    [31.9547, 120.8954, "Langshan · Guangjiao Temple", "狼山 · 广教寺", "lang", false, "right"],
-    [32.0035, 120.7135, "Shanghai–Suzhou–Nantong Bridge (2020)", "沪苏通长江公铁大桥", "bridge", false, "left"],
-    [31.7894, 121.0022, "Sutong Bridge (2008)", "苏通长江大桥", "bridge", false, "right"],
+    { ll: [32.0132, 120.8648], en: "Nantong Museum", zh: "南通博物苑", g: "old", dir: "right",
+      photo: "The South Building of Nantong Museum 01 2013-01.JPG",
+      den: "Founded by Zhang Jian in 1905, China's first public museum, a garden and museum in one.",
+      dzh: "1905 年由张謇创办的中国第一座公共博物馆，园馆一体。" },
+    { ll: [32.0218, 120.8649], en: "Nantong High School", zh: "南通中学", g: "old", dir: "right",
+      photo: "Bell tower, campus of Nantong Middle School, PRC.jpg",
+      den: "Founded by Zhang Jian in 1909 as the city's first modern secondary school.",
+      dzh: "1909 年由张謇创办，是南通第一所新式中学。" },
+    { ll: [32.0186, 120.8604], en: "Bell Tower", zh: "钟楼", g: "old", dir: "left", approx: true,
+      photo: "Nantong Bell Tower and Watch Tower 01 2013-01.jpg",
+      den: "Western-style clock tower of 1914 standing in front of the Yuan-dynasty watchtower.",
+      dzh: "1914 年建成的西式钟楼，立在元代谯楼之前。" },
+    { ll: [32.0225, 120.8589], en: "Tianning Temple", zh: "天宁寺", g: "old", dir: "left",
+      photo: "Tianning Temple in Nantong 41 2013-01.jpg",
+      den: "First built in 863, the oldest temple in the city, with the Guangxiao Pagoda.",
+      dzh: "始建于 863 年，城里最古老的寺庙，寺内有光孝塔。" },
+    { ll: [32.0158, 120.8658], en: "Hao River", zh: "濠河", g: "old", dir: "bottom",
+      photo: "Nantong skyline flanking the Hao River.jpg",
+      den: "The ancient moat around the old town, about 10 km long: the city's \"emerald necklace.\"",
+      dzh: "环绕老城的古护城河，周长约 10 公里，被称为南通的“翡翠项链”。" },
+    { ll: [32.0105, 120.8763], en: "Textile Museum", zh: "南通纺织博物馆", g: "old", dir: "right",
+      den: "A museum of the textile industry that made modern Nantong.",
+      dzh: "讲述成就近代南通的纺织工业的博物馆。" },
+    { ll: [32.0635, 120.8102], en: "Dasheng Cotton Mill", zh: "大生纱厂", g: "tangzha", dir: "right", approx: true,
+      den: "Founded by Zhang Jian in 1895 on the canal at Tangzha; its clock tower still rings on the hour.",
+      dzh: "1895 年张謇在唐闸运河边创办，纱厂钟楼至今整点报时。" },
+    { ll: [31.981, 120.894], en: "Municipal Government / CBD", zh: "市政府 · 中央商务区", g: "new", dir: "left",
+      den: "The new civic center along Century Avenue.",
+      dzh: "沿世纪大道发展起来的新城中心。" },
+    { ll: [31.9683, 120.939], en: "Grand Theatre · Zilang Lake", zh: "南通大剧院 · 紫琅湖", g: "new", dir: "right", approx: true,
+      den: "Paul Andreu's theatre with five petal-like halls on the gourd-shaped Zilang Lake.",
+      dzh: "保罗·安德鲁设计的大剧院，五个演出厅像五片花瓣，立在葫芦形的紫琅湖畔。" },
+    { ll: [31.9547, 120.8954], en: "Langshan · Guangjiao Temple", zh: "狼山 · 广教寺", g: "lang", dir: "right",
+      photo: "Nantong Langshan Scenic Spot (Wolf Hill).jpg",
+      den: "About 107 m high, with Guangjiao Temple (founded 669) on the summit.",
+      dzh: "海拔约 107 米，山顶的广教寺始建于 669 年。" },
+    { ll: [32.0035, 120.7135], en: "Shanghai–Suzhou–Nantong Bridge (2020)", zh: "沪苏通长江公铁大桥", g: "bridge", dir: "left",
+      photo: "Husutong Yangtze River Bridge1.JPG",
+      den: "The world's first rail-and-road cable-stayed bridge with a main span over 1 km.",
+      dzh: "世界首座主跨超千米的公铁两用斜拉桥。" },
+    { ll: [31.7894, 121.0022], en: "Sutong Bridge (2008)", zh: "苏通长江大桥", g: "bridge", dir: "right",
+      photo: "Sutong Yangtze River Bridge.JPG",
+      den: "Opened in 2008 with a 1,088 m main span.",
+      dzh: "2008 年通车，主跨 1088 米。" },
   ];
+
+  const commonsImg = (f) => "https://commons.wikimedia.org/wiki/Special:FilePath/" + encodeURIComponent(f.replace(/ /g, "_")) + "?width=640";
+  const commonsPage = (f) => "https://commons.wikimedia.org/wiki/File:" + encodeURIComponent(f.replace(/ /g, "_"));
 
   const VIEWS = {
     city: { center: [32.17, 121.08], zoom: 9, fit: true, focus: null, groups: ["bridge"] },
@@ -101,27 +138,47 @@
   }
 
   // ---------------- places ----------------
+  function popupHtml(p) {
+    const zh = lang() === "zh";
+    const img = p.photo
+      ? `<a class="nt-pop-img" href="${commonsPage(p.photo)}" target="_blank" rel="noopener"><img src="${commonsImg(p.photo)}" alt="${p.en}" loading="lazy" onerror="this.closest('a').style.display='none'"></a>`
+      : "";
+    const credit = p.photo
+      ? `<div class="nt-pop-credit">${zh ? "图片" : "Photo"}: <a href="${commonsPage(p.photo)}" target="_blank" rel="noopener">Wikimedia Commons</a>${zh ? "（作者与授权见原页面）" : " (see page for author &amp; license)"}</div>`
+      : "";
+    const approx = p.approx ? `<div class="nt-pop-approx">${zh ? "标点为大致位置" : "Pin location is approximate"}</div>` : "";
+    return `${img}<div class="nt-pop-body"><b>${zh ? p.zh : p.en}</b><span class="nt-pop-sub">${zh ? p.en : p.zh}</span><p>${zh ? p.dzh : p.den}</p>${approx}${credit}</div>`;
+  }
+
   function drawPlaces() {
     placeLayer.clearLayers();
     const v = VIEWS[current];
-    PLACES.filter((p) => v.groups.includes(p[4])).forEach((p) => {
-      const m = L.circleMarker([p[0], p[1]], {
-        radius: p[4] === "bridge" ? 6 : 7,
+    const zh = lang() === "zh";
+    PLACES.filter((p) => v.groups.includes(p.g)).forEach((p) => {
+      const m = L.circleMarker(p.ll, {
+        radius: p.g === "bridge" ? 6 : 7,
         color: "#ffffff",
         weight: 2,
-        fillColor: "#f59e0b",
+        fillColor: p.photo ? "#f59e0b" : "#fbbf24",
         fillOpacity: 1,
         className: "nt-pin",
       });
-      const label = lang() === "zh" ? `<b>${p[3]}</b><span>${p[2]}${p[5] ? " · 大致位置" : ""}</span>` : `<b>${p[2]}</b><span>${p[3]}${p[5] ? " · approx." : ""}</span>`;
-      m.bindTooltip(label, {
-        permanent: true,
-        direction: p[6] || "right",
-        offset: p[6] === "left" ? [-8, 0] : [8, 0],
-        className: "nt-label",
-        opacity: 1,
-      });
+      const cam = p.photo ? ' <i class="fa-solid fa-camera"></i>' : "";
+      const label = zh
+        ? `<b>${p.zh}${cam}</b><span>${p.en}${p.approx ? " · 大致位置" : ""}</span>`
+        : `<b>${p.en}${cam}</b><span>${p.zh}${p.approx ? " · approx." : ""}</span>`;
+      const off = { left: [-8, 0], right: [8, 0], top: [0, -8], bottom: [0, 8] }[p.dir || "right"];
+      m.bindTooltip(label, { permanent: true, direction: p.dir || "right", offset: off, className: "nt-label", opacity: 1, interactive: true });
+      m.bindPopup(popupHtml(p), { className: "nt-pop", maxWidth: 300, minWidth: 240, autoPanPadding: [20, 60] });
       m.addTo(placeLayer);
+      setTimeout(() => {
+        const t = m.getTooltip && m.getTooltip();
+        const el = t && t.getElement && t.getElement();
+        if (el && !el.dataset.ntClick) {
+          el.dataset.ntClick = "1";
+          el.addEventListener("click", (e) => { e.stopPropagation(); m.openPopup(); });
+        }
+      }, 0);
     });
   }
 

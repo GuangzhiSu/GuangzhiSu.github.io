@@ -53,8 +53,8 @@ nav: false
     <div id="nt-map" class="nt-map" data-geo="{{ '/assets/json/maps/nantong.json' | relative_url }}"></div>
     <p class="nt-hint">
       <i class="fa-solid fa-satellite"></i>
-      <span class="l-en">Satellite view · hover or tap a district · drag to pan, use + / − to zoom · switch to street map at top right</span>
-      <span class="l-zh">卫星影像 · 悬停或点按区县查看介绍 · 拖动平移，用 + / − 缩放 · 右上角可切换街道地图</span>
+      <span class="l-en">Satellite view · click a pin (📷 = photo) · hover or tap a district · drag to pan, + / − to zoom</span>
+      <span class="l-zh">卫星影像 · 点击标点查看介绍（📷 有照片）· 悬停或点按区县 · 拖动平移，+ / − 缩放</span>
     </p>
   </div>
 
@@ -111,6 +111,7 @@ nav: false
           <li><b>Nantong Museum 南通博物苑</b>: founded by Zhang Jian in <b>1905</b> as China's first public museum, set in a garden beside the moat.</li>
           <li><b>Bell Tower 钟楼</b>: a western-style tower built in the 1910s in front of the Yuan-dynasty watchtower. Its clock was made by J B Joyce &amp; Co in England.</li>
           <li><b>Tianning Temple 天宁寺</b>: first built in <b>863</b>, the oldest temple in the city.</li>
+          <li><b>Nantong High School 南通中学</b>: founded by Zhang Jian in <b>1909</b> as the city's first modern secondary school, still one of Jiangsu's best-known high schools.</li>
           <li><b>Sijie 寺街 and Xinanying 西南营</b>: lanes of old houses that people still live in.</li>
         </ul>
         <p class="nt-note">On the satellite view you can see the moat curling around the old town. The Bell Tower pin is approximate.</p>
@@ -122,6 +123,7 @@ nav: false
           <li><b>南通博物苑</b>：<b>1905 年</b>由张謇创办，是中国第一座公共博物馆，园馆一体，就在濠河边。</li>
           <li><b>钟楼</b>：建于 1910 年代的西式钟楼，立在元代谯楼之前，机械钟由英国 J B Joyce 公司制造。</li>
           <li><b>天宁寺</b>：始建于 <b>863 年</b>，是城里最古老的寺庙。</li>
+          <li><b>南通中学</b>：<b>1909 年</b>由张謇创办，是南通第一所新式中学，至今仍是江苏知名的高中。</li>
           <li><b>寺街和西南营</b>：至今仍有人居住的老街巷。</li>
         </ul>
         <p class="nt-note">在卫星图上能看到濠河绕着老城一圈。钟楼的标点为大致位置。</p>
@@ -246,6 +248,7 @@ nav: false
     <li><a href="https://regional.chinadaily.com.cn/nantong/2018-07/17/c_255881.htm" target="_blank" rel="noopener">Bell Tower</a>, <a href="https://zh.wikipedia.org/wiki/天宁寺_(南通)" target="_blank" rel="noopener">Tianning Temple</a>, <a href="https://en.wikipedia.org/wiki/Langshan_(Nantong)" target="_blank" rel="noopener">Langshan</a>, <a href="https://en.wikipedia.org/wiki/Guangjiao_Temple_(Nantong)" target="_blank" rel="noopener">Guangjiao Temple</a></li>
     <li><a href="http://m.banyuetan.org/dfgc/detail/20181129/1000200033136151543474751899422663_1.html" target="_blank" rel="noopener">Central Innovation Zone</a> and <a href="https://www.gooood.cn/en/nantong-grand-theatre-by-biad-paul-andreu-plus-project.htm" target="_blank" rel="noopener">Nantong Grand Theatre</a></li>
     <li>Satellite imagery: Esri World Imagery (Esri, Maxar, Earthstar Geographics).</li>
+    <li>Photos: Wikimedia Commons contributors; each photo links to its page with author and license. <a href="https://en.wikipedia.org/wiki/Nantong_Middle_School_of_Jiangsu_Province" target="_blank" rel="noopener">Nantong High School</a> (location and founding).</li>
     <li>Boundaries: DataV.GeoAtlas via <a href="https://github.com/lyhmyd1211/GeoMapData_CN" target="_blank" rel="noopener">GeoMapData_CN</a>, merged to current divisions and converted to WGS-84.</li>
   </ul>
 </section>

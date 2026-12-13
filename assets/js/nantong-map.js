@@ -30,14 +30,14 @@
   ];
 
   const VIEWS = {
-    city: { center: [32.17, 121.08], zoom: 9, focus: null, groups: ["bridge"] },
+    city: { center: [32.17, 121.08], zoom: 9, fit: true, focus: null, groups: ["bridge"] },
     river: { center: [31.93, 120.9], zoom: 10, focus: null, groups: ["bridge"] },
     chongchuan: { center: [31.985, 120.905], zoom: 11, focus: "崇川区", groups: ["old", "tangzha", "new", "lang"] },
     oldtown: { center: [32.0175, 120.8635], zoom: 15, focus: "崇川区", groups: ["old"] },
     tangzha: { center: [32.045, 120.835], zoom: 13, focus: "崇川区", groups: ["tangzha", "old"] },
-    newtown: { center: [31.982, 120.905], zoom: 13, focus: "崇川区", groups: ["new", "old"] },
+    newtown: { center: [31.976, 120.915], zoom: 13, focus: "崇川区", groups: ["new", "old"] },
     langshan: { center: [31.958, 120.893], zoom: 14, focus: "崇川区", groups: ["lang"] },
-    beyond: { center: [32.17, 121.08], zoom: 9, focus: null, groups: ["bridge"] },
+    beyond: { center: [32.17, 121.08], zoom: 9, fit: true, focus: null, groups: ["bridge"] },
   };
 
   const theme = () => getComputedStyle(document.documentElement).getPropertyValue("--global-theme-color").trim() || "#b509ac";
@@ -128,7 +128,8 @@
     const v = VIEWS[key];
     if (districtLayer) districtLayer.setStyle(districtStyle);
     drawPlaces();
-    if (map.flyTo) map.flyTo(v.center, v.zoom, { duration: 1.6 });
+    if (v.fit && districtLayer && map.flyToBounds) map.flyToBounds(districtLayer.getBounds(), { padding: [12, 12], duration: 1.6 });
+    else if (map.flyTo) map.flyTo(v.center, v.zoom, { duration: 1.6 });
     else map.setView(v.center, v.zoom, { animate: true });
     document.querySelectorAll(".nt-chip").forEach((b) => b.classList.toggle("active", b.dataset.view === key));
     document.querySelectorAll(".nt-step").forEach((s) => s.classList.toggle("is-active", s.dataset.view === key));
@@ -195,6 +196,7 @@
       .then((geo) => {
         districtLayer = (L.geoJSON || L.geoJson)(geo, { style: districtStyle, onEachFeature: onEachDistrict }).addTo(map);
         placeLayer.bringToFront && placeLayer.eachLayer((l) => l.bringToFront());
+        map.fitBounds(districtLayer.getBounds(), { padding: [12, 12] });
         drawPlaces();
         setupScroll();
       })
